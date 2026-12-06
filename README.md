@@ -5,7 +5,7 @@
 
 <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=17&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=450&lines=Java+%7C+Spring+Boot;Full+Stack+Development;Building+ideas+into+software." />
 
-<a href="https://www.linkedin.com/in/felipe-miguel-232096337/"><img src="https://img.shields.io/badge/LINKEDIN-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/felipe-miguel-232096337/"><img src="https://img.shields.io/badge/LINKEDIN-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://github.com/felipemiguelsouza"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 </div>
@@ -13,7 +13,7 @@
 ##
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=java,spring,html,css,js,ts,angular,mysql,postgres,git,github,idea,vscode,postman&perline=17" />
+<img src="https://skillicons.dev/icons?i=java,spring,angular,html,css,js,ts,mysql,postgres,git,github,idea,vscode,postman&perline=17" />
 </div>
 
 ##
