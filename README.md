@@ -19,8 +19,8 @@
 ##
 
 <div align="center">
-<img width="49%" src="https://github-stats-extended.vercel.app/api?username=felipemiguelsouza&show_icons=true&theme=midnight-purple&hide_border=true" />
-<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs?username=felipemiguelsouza&layout=compact&theme=midnight-purple&hide_border=true" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=felipemiguelsouza&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs?username=felipemiguelsouza&layout=compact&theme=midnight-purple&hide_border=true&count_private=true" />
 <br/>
 <img width="65%" src="https://streak-stats.demolab.com?user=felipemiguelsouza&theme=transparent&hide_border=true&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" />
 </div>
