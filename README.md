@@ -15,7 +15,7 @@
 ## ⚡ Tech Stack
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=java,spring,python,html,css,js,ts,angular,vue,react,mysql,postgres,git,github,idea,vscode,postman&perline=17" />
+<img src="https://skillicons.dev/icons?i=java,spring,html,css,js,ts,angular,mysql,postgres,git,github,idea,vscode,postman,dell&perline=17" />
 </div>
 
 ---
