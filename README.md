@@ -145,13 +145,17 @@ src="https://streak-stats.demolab.com?user=felipemiguelsouza&theme=transparent&h
 
 ---
 
+
 ## 📈 Contribution Graph
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=felipemiguelsouza&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=C4B5FD&area=true&hide_border=true" />
+<img width="100%"
+src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=felipemiguelsouza&theme=github-compact"
+alt="GitHub Contribution Graph" />
 
 </div>
+
 
 ---
 
