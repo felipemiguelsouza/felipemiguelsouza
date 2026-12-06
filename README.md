@@ -44,11 +44,11 @@ Também exploro o desenvolvimento Front-end e outras tecnologias, buscando ampli
 
 ### Backend
 
-<img src="https://skillicons.dev/icons?i=java,spring,maven,python,fastapi" />
+<img src="https://skillicons.dev/icons?i=java,spring,maven" />
 
 ### Frontend
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,vue,react" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,angular" />
 
 ### Database
 
@@ -76,6 +76,8 @@ Aplicação para controle financeiro, gerenciamento de contas, movimentações e
 
 `Java` `Spring Boot` `MySQL` `JavaScript`
 
+###
+
 </td>
 <td width="50%">
 
@@ -86,6 +88,8 @@ Aplicação para controle financeiro, gerenciamento de contas, movimentações e
 Plataforma de monitoramento de incêndios florestais com inteligência artificial, dados geográficos e participação cidadã.
 
 `Python` `FastAPI` `PostGIS` `Vue.js`
+
+###
 
 </td>
 </tr>
@@ -100,6 +104,8 @@ Projeto voltado à presença digital e desenvolvimento de soluções web para ne
 
 `HTML` `CSS` `JavaScript`
 
+###
+
 </td>
 <td width="50%">
 
@@ -110,6 +116,8 @@ Projeto voltado à presença digital e desenvolvimento de soluções web para ne
 Explorando novas tecnologias, arquiteturas e possibilidades no desenvolvimento de software.
 
 `Java` `Angular` `TypeScript`
+
+###
 
 </td>
 </tr>
