@@ -12,7 +12,7 @@
   <a href="https://www.linkedin.com/in/felipe-miguel-232096337/">
     <img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://github.com/SEU_USUARIO">
+  <a href="https://github.com/felipemiguelsouza">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
@@ -121,13 +121,13 @@ Explorando novas tecnologias, arquiteturas e possibilidades no desenvolvimento d
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=felipemiguelsouza&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=felipemiguelsouza&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" />
 
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=SEU_USUARIO&theme=transparent&hide_border=true&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" />
+<img width="70%" src="https://streak-stats.demolab.com?user=felipemiguelsouza&theme=transparent&hide_border=true&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" />
 
 </div>
 
@@ -137,7 +137,7 @@ Explorando novas tecnologias, arquiteturas e possibilidades no desenvolvimento d
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SEU_USUARIO&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=C4B5FD&area=true&hide_border=true" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=felipemiguelsouza&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=C4B5FD&area=true&hide_border=true" />
 
 </div>
 
@@ -162,7 +162,7 @@ Explorando novas tecnologias, arquiteturas e possibilidades no desenvolvimento d
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=SEU_USUARIO&style=for-the-badge&color=7C3AED&label=VISUALIZAÇÕES+DO+PERFIL" />
+<img src="https://komarev.com/ghpvc/?username=felipemiguelsouza&style=for-the-badge&color=7C3AED&label=VISUALIZAÇÕES+DO+PERFIL" />
 
 **Obrigado por visitar meu perfil! 💜**
 
