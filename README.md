@@ -12,7 +12,7 @@
 
 ---
 
-## ⚡ Tech Stack
+##
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=java,spring,html,css,js,ts,angular,mysql,postgres,git,github,idea,vscode,postman&perline=17" />
@@ -20,7 +20,7 @@
 
 ---
 
-## 📊 GitHub Analytics
+##
 
 <div align="center">
 <img width="49%" src="https://github-stats-extended.vercel.app/api?username=felipemiguelsouza&show_icons=true&theme=midnight-purple&hide_border=true" />
