@@ -125,17 +125,21 @@ Explorando novas tecnologias, arquiteturas e possibilidades no desenvolvimento d
 
 ---
 
+
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=felipemiguelsouza&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" />
+<img width="49%"
+src="https://github-stats-extended.vercel.app/api?username=felipemiguelsouza&show_icons=true&theme=midnight-purple&hide_border=true" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=felipemiguelsouza&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" />
+<img width="49%"
+src="https://github-stats-extended.vercel.app/api/top-langs?username=felipemiguelsouza&layout=compact&theme=midnight-purple&hide_border=true" />
 
-<br/>
+<br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=felipemiguelsouza&theme=transparent&hide_border=true&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" />
+<img width="70%"
+src="https://streak-stats.demolab.com?user=felipemiguelsouza&theme=transparent&hide_border=true&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" />
 
 </div>
 
